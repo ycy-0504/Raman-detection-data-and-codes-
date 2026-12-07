@@ -1,0 +1,4 @@
+﻿record_key,batch,sample_id,concentration,sex,threshold,predicted_sex,correct
+R006,1,5,7.336611,0,7.4025870000000005,1,False
+R198,6,11,5.482551,0,7.056121,1,False
+R223,7,5,5.931272,0,7.056121,1,False

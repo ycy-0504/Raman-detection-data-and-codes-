@@ -1,0 +1,20 @@
+{
+  "protocol_file": "cnn_protocol_v5.json",
+  "protocol_sha256": "9ce8a4ee641bcb9423f8bae824806f3e4f0cdb9532b353fc92b7e6a58df1849c",
+  "script_sha256": "1079b796c7c6b0f46f96c0bf0428439e5ef03f937f4aa1d945677d46c4728b57",
+  "numpy": "2.3.5",
+  "backend": "pure NumPy parameter-matched specificity-regularized physics-residual 1D CNN",
+  "gradient_check": "passed",
+  "parameter_counts": {
+    "parameter_matched_full_cnn": 479,
+    "parameter_matched_window_cnn": 479,
+    "window_plus_projections": 479,
+    "window_plus_detector": 484,
+    "window_plus_auxiliary": 485,
+    "physics_residual_cnn": 483
+  },
+  "n_eggs": 288,
+  "outer_folds": 8,
+  "dprime_accuracy_correlation": 0.77188432844592,
+  "claim_limit": "The analysis is a real-background semi-synthetic detectability experiment. Decoy selection uses outer-training covariance only, and held-out decoys are excluded from detector constraints and neural training."
+}

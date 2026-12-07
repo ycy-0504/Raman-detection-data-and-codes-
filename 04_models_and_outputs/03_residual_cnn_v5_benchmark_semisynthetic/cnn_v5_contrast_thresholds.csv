@@ -1,0 +1,15 @@
+model,target_balanced_accuracy,estimated_contrast_q
+decoy_orthogonal_detector,0.8,0.11004273504273511
+decoy_orthogonal_detector,0.9,0.1892233009708739
+parameter_matched_full_cnn,0.8,0.18924148606811142
+parameter_matched_full_cnn,0.9,
+parameter_matched_window_cnn,0.8,0.19613793103448285
+parameter_matched_window_cnn,0.9,
+window_plus_projections,0.8,0.1377416073245168
+window_plus_projections,0.9,0.22942708333333328
+window_plus_detector,0.8,0.10398550724637691
+window_plus_detector,0.9,0.19676258992805762
+window_plus_auxiliary,0.8,0.195617529880478
+window_plus_auxiliary,0.9,
+physics_residual_cnn,0.8,
+physics_residual_cnn,0.9,0.1861607142857143

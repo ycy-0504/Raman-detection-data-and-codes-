@@ -1,0 +1,68 @@
+{
+  "model": "high_resolution_full_cnn",
+  "points_per_channel": 291,
+  "total_input_points": 1455,
+  "parameters": 479,
+  "design": "Only full-range interpolation resolution changes from 31 to 291 points per segment. No tuning after evaluation. Same source functions, folds, augmentation, seeds, optimizer and five-seed logit ensemble.",
+  "training": {
+    "base_augmentations_per_egg": 12,
+    "calibration_decoys_per_egg": 4,
+    "augmentations_per_egg": 16,
+    "augmentation_mix": [
+      {
+        "scenario": "nominal_020",
+        "repeats": 3,
+        "neutral": false
+      },
+      {
+        "scenario": "mixed_mismatch",
+        "repeats": 3,
+        "neutral": false
+      },
+      {
+        "scenario": "shift_minus10",
+        "repeats": 1,
+        "neutral": false
+      },
+      {
+        "scenario": "shift_plus10",
+        "repeats": 1,
+        "neutral": false
+      },
+      {
+        "scenario": "width_075",
+        "repeats": 1,
+        "neutral": false
+      },
+      {
+        "scenario": "width_125",
+        "repeats": 1,
+        "neutral": false
+      },
+      {
+        "scenario": "shuffled_concentration",
+        "repeats": 1,
+        "neutral": true
+      },
+      {
+        "scenario": "zero_signal_stress",
+        "repeats": 1,
+        "neutral": true
+      }
+    ],
+    "neutral_control_soft_target": 0.5,
+    "neutral_control_weight": 0.5,
+    "optimizer": "Adam implemented in NumPy",
+    "learning_rate": 0.0025,
+    "weight_decay": 0.0001,
+    "auxiliary_loss_weight": 0.2,
+    "batch_size": 128,
+    "fixed_epochs": 30,
+    "training_seeds_per_outer_fold": 5,
+    "decision_threshold": 0,
+    "random_seed": 2026091705
+  },
+  "source_sha256": "1079b796c7c6b0f46f96c0bf0428439e5ef03f937f4aa1d945677d46c4728b57",
+  "seconds": 345.20008420944214,
+  "all_scenario_filter_scores_match_archive": true
+}
