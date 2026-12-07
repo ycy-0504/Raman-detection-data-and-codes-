@@ -1,0 +1,17 @@
+{
+  "version": "2.0",
+  "purpose": "Exploratory, real-background, signal-injection detector benchmark; not validation of an experimentally observed molecular fingerprint.",
+  "data_unit": "egg",
+  "outer_validation": "leave one of eight batches out",
+  "inner_validation": "three grouped folds within outer training batches",
+  "selection_target": "mean inner balanced accuracy across nominal and composite template-mismatch scenarios at injected amplitude/noise RMS = 0.20",
+  "covariance_ridge_grid": [0.01, 0.05, 0.20, 1.0],
+  "models": ["matched", "legacy_pca", "regularized_covariance", "shape_constrained", "multipeak_gls"],
+  "scenarios": ["real_unmodified", "zero_signal_stress", "nominal_010", "nominal_015", "nominal_020", "nominal_025", "shift_minus10", "shift_plus10", "width_075", "width_125", "relative_peak_cv020", "mixed_mismatch", "shuffled_concentration", "wrong_fingerprint"],
+  "primary_scenario": "nominal_020",
+  "monte_carlo_iterations": 40,
+  "random_seed": 2026091617,
+  "interval": "paired batch bootstrap 2000 draws, fixed out-of-fold predictions; 40 MC runs are not independent eggs",
+  "coverage": "cutoffs selected on inner out-of-fold confidence then applied unchanged to held batch",
+  "claim_limit": "Unknown target-specific fingerprint and response coefficient. Target concentrations are used to generate the synthetic part of held-out inputs. Success does not demonstrate real Raman sex classification or a calibrated digital twin."
+}

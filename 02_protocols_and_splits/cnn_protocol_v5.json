@@ -1,0 +1,62 @@
+{
+  "version": "5.0",
+  "output_tag": "cnn_v5",
+  "status": "non-overlapping decoy and modular comparison protocol fixed before v5 outer-fold predictions were inspected",
+  "objective": "Evaluate Raman target recoverability, specificity, and the contribution of integrated physics guidance under batch-held-out validation.",
+  "independent_unit": "egg",
+  "outer_validation": "leave one complete experimental batch out",
+  "models": {
+    "parameter_matched_full_cnn": {"input": "full", "physics": "none", "hidden_units": 27, "auxiliary": false, "residual_skip": false, "parameters": 479},
+    "parameter_matched_window_cnn": {"input": "window", "physics": "none", "hidden_units": 27, "auxiliary": false, "residual_skip": false, "parameters": 479},
+    "window_plus_projections": {"input": "window", "physics": "projections", "hidden_units": 18, "auxiliary": false, "residual_skip": false, "parameters": 479},
+    "window_plus_detector": {"input": "window", "physics": "detector", "hidden_units": 25, "auxiliary": false, "residual_skip": false, "parameters": 484},
+    "window_plus_auxiliary": {"input": "window", "physics": "none", "hidden_units": 25, "auxiliary": true, "residual_skip": false, "parameters": 485},
+    "physics_residual_cnn": {"input": "window", "physics": "full", "hidden_units": 16, "auxiliary": true, "residual_skip": true, "parameters": 483}
+  },
+  "architecture": {"channels": 5, "points_per_channel": 31, "conv_filters": 8, "kernel_size": 5},
+  "decoy_design": {
+    "candidate_count": 500,
+    "selected_per_outer_fold": 6,
+    "calibration_decoys": 4,
+    "held_out_decoys": 2,
+    "target_window_exclusion_cm-1": 70,
+    "minimum_peak_separation_cm-1": 65,
+    "candidate_seed": 2026091711,
+    "selection": "training-covariance correlation to the nominal template with greedy pairwise-diversity penalty",
+    "matched_properties": "five Lorentzian peaks with the nominal width and amplitude multisets, identical RMS normalization, and identical concentration encoding"
+  },
+  "training": {
+    "base_augmentations_per_egg": 12,
+    "calibration_decoys_per_egg": 4,
+    "augmentations_per_egg": 16,
+    "augmentation_mix": [
+      {"scenario": "nominal_020", "repeats": 3, "neutral": false},
+      {"scenario": "mixed_mismatch", "repeats": 3, "neutral": false},
+      {"scenario": "shift_minus10", "repeats": 1, "neutral": false},
+      {"scenario": "shift_plus10", "repeats": 1, "neutral": false},
+      {"scenario": "width_075", "repeats": 1, "neutral": false},
+      {"scenario": "width_125", "repeats": 1, "neutral": false},
+      {"scenario": "shuffled_concentration", "repeats": 1, "neutral": true},
+      {"scenario": "zero_signal_stress", "repeats": 1, "neutral": true}
+    ],
+    "neutral_control_soft_target": 0.5,
+    "neutral_control_weight": 0.5,
+    "optimizer": "Adam implemented in NumPy",
+    "learning_rate": 0.0025,
+    "weight_decay": 0.0001,
+    "auxiliary_loss_weight": 0.2,
+    "batch_size": 128,
+    "fixed_epochs": 30,
+    "training_seeds_per_outer_fold": 5,
+    "decision_threshold": 0,
+    "random_seed": 2026091705
+  },
+  "evaluation": {
+    "test_monte_carlo_repetitions": 40,
+    "primary_scenario": "nominal_020",
+    "primary_metric": "balanced accuracy",
+    "decoy_scenarios": ["decoy_calibration_1", "decoy_calibration_2", "decoy_calibration_3", "decoy_calibration_4", "decoy_heldout_1", "decoy_heldout_2"]
+  },
+  "comparison_rule": "All neural models use identical outer folds, augmentation rows, optimizer settings, epochs, seeds, and decision threshold. Every architecture contains 479-485 trainable parameters.",
+  "claim_limit": "The analysis is a real-background semi-synthetic detectability experiment. Decoy selection uses outer-training covariance only, and held-out decoys are excluded from detector constraints and neural training."
+}

@@ -1,0 +1,12 @@
+{
+  "purpose": "Exploratory real-spectrum-only transfer audit. No simulated signal and no concentration used in fitting or prediction.",
+  "outer_validation": "Leave one experimental batch out, 8 folds",
+  "inner_validation": "Three grouped folds over training batches only",
+  "families": ["single_linear", "mean_linear", "repeat_noise_linear", "repeat_noise_rbf", "batch_nuisance_linear"],
+  "ridge_grid": [0.01, 0.1, 1.0, 10.0, 100.0],
+  "rbf_width_grid": [0.5, 1.0, 2.0],
+  "noise_variance_floor": "Training residual variance 20th percentile",
+  "batch_nuisance_penalty": 4.0,
+  "selection": "Inner balanced accuracy; all families reported. No best outer fold or posthoc subset selection.",
+  "random_seed": 2026091618
+}
