@@ -1,0 +1,1 @@
+UNZIP ycy1 to ycy8. put them into folder raw_raman_scans, and puy into 01_measured_raw_data
