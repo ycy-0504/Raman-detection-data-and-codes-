@@ -1,3 +1,5 @@
+Due to file upload size limits, the raw data has been uploaded to the root directory. Please unzip the files ycy1 through ycy8, place them in a folder named raw_raman_scans, and move that entire folder into 01_measured_raw_data.
+
 # Data, Code, and Trained Models Package
 
 **Manuscript Title:** Covariance-aware Raman detection for chicken embryo sexing using a semi-synthetic allantoic fluid benchmark  
