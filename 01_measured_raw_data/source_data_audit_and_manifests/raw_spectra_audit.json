@@ -1,0 +1,116 @@
+{
+  "folder_counts": [
+    {
+      "folder": "ycy1",
+      "files": 169,
+      "inferred_sample_keys": 42,
+      "examples": [
+        "1-1-01.CSV",
+        "1-1-02.CSV",
+        "1-1-03.CSV"
+      ]
+    },
+    {
+      "folder": "ycy2",
+      "files": 169,
+      "inferred_sample_keys": 42,
+      "examples": [
+        "2-1-01.CSV",
+        "2-1-02.CSV",
+        "2-1-03.CSV"
+      ]
+    },
+    {
+      "folder": "ycy3",
+      "files": 146,
+      "inferred_sample_keys": 37,
+      "examples": [
+        "3-1-01.CSV",
+        "3-1-02.CSV",
+        "3-1-03.CSV"
+      ]
+    },
+    {
+      "folder": "ycy4",
+      "files": 122,
+      "inferred_sample_keys": 38,
+      "examples": [
+        "1.1.CSV",
+        "1.2.CSV",
+        "10.1.CSV"
+      ]
+    },
+    {
+      "folder": "ycy5",
+      "files": 37,
+      "inferred_sample_keys": 37,
+      "examples": [
+        "1.CSV",
+        "10.CSV",
+        "11.CSV"
+      ]
+    },
+    {
+      "folder": "ycy6",
+      "files": 126,
+      "inferred_sample_keys": 42,
+      "examples": [
+        "1.1.CSV",
+        "1.2.CSV",
+        "1.3.CSV"
+      ]
+    },
+    {
+      "folder": "ycy7",
+      "files": 119,
+      "inferred_sample_keys": 40,
+      "examples": [
+        "1.1.CSV",
+        "1.2.CSV",
+        "1.3.CSV"
+      ]
+    },
+    {
+      "folder": "ycy8",
+      "files": 110,
+      "inferred_sample_keys": 37,
+      "examples": [
+        "1.1.CSV",
+        "1.2.CSV",
+        "1.3.CSV"
+      ]
+    }
+  ],
+  "source_files": 998,
+  "unique_spectra": 997,
+  "duplicate_source_groups": [
+    [
+      "2026yukou\\lam\\ycy4\\15.3.CSV",
+      "2026yukou\\lam\\ycy4\\16.1.CSV"
+    ]
+  ],
+  "inferred_sample_keys": 315,
+  "repeats_histogram": {
+    "3": 145,
+    "4": 126,
+    "6": 1,
+    "5": 1,
+    "2": 5,
+    "1": 37
+  },
+  "axis_identical": true,
+  "axis_range": [
+    99.05639,
+    3500.872
+  ],
+  "axis_step_median": 0.9640000000001692,
+  "all_first_zero": true,
+  "all_last_zero": true,
+  "negative_fraction_median": 0.3080192689147067,
+  "within_key_raw_correlation_400_1800": {
+    "median": 0.9711721562215401,
+    "q10": 0.9148221179152559,
+    "q90": 0.9904530244409755
+  },
+  "warning": "Sample keys and replicate meaning inferred from filenames, not confirmed. Spectral axis likely Raman shift; CSV has no units or instrument metadata."
+}

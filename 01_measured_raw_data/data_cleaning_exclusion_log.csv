@@ -1,0 +1,8 @@
+exclusion_type,batch,sample_id,record_or_file,sex_label,estradiol_pg_per_mL,reason,action_taken
+elisa_record,3,1,R075,Female,10.424056,conflicting_duplicate_elisa_reading,excluded_egg_prior_to_modeling
+elisa_record,3,1,R076,Female,11.138333,conflicting_duplicate_elisa_reading,excluded_egg_prior_to_modeling
+elisa_record,4,12,R123,Male,4.178630,conflicting_duplicate_elisa_reading,excluded_egg_prior_to_modeling
+elisa_record,4,12,R124,Male,4.698277,conflicting_duplicate_elisa_reading,excluded_egg_prior_to_modeling
+elisa_record,5,21,R170,Female,9.473699,missing_raman_scans,excluded_egg_prior_to_modeling
+raman_scan,4,15,ycy4/15.3.CSV,linked_egg_retained_with_2_verified_scans,,exact_sha256_cross_egg_duplicate (1b77a0f78d1507f5),discarded_duplicate_scan_before_egg_averaging
+raman_scan,4,16,ycy4/16.1.CSV,linked_egg_retained_with_2_verified_scans,,exact_sha256_cross_egg_duplicate (1b77a0f78d1507f5),discarded_duplicate_scan_before_egg_averaging

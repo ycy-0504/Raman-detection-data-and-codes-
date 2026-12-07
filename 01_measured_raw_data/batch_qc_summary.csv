@@ -1,0 +1,9 @@
+batch,expected_eggs,concentration_rows,unique_concentration_ids,duplicate_concentration_ids,missing_concentration_ids,spectral_files,unique_spectral_ids,missing_spectral_ids,safe_matched_eggs,spectra_used
+1,42,41,41,,"42",123,41,42,41,123
+2,42,32,32,,"10,11,12,13,14,15,16,17,18,40",127,42,,32,96
+3,37,37,36,1,"19",111,37,,35,105
+4,38,38,37,12,"13",113,38,,36,105
+5,38,38,38,,"",37,37,21,37,37
+6,31,31,31,,"",93,31,,31,93
+7,40,39,39,,"11",119,40,,39,116
+8,37,37,37,,"",110,37,,37,110
